@@ -22,7 +22,7 @@ export default function FeaturedGame({
       className="scroll-mt-40 sm:scroll-mt-28 overflow-hidden rounded-3xl border border-lime-300/25 bg-gradient-to-br from-blue-950/70 via-zinc-950 to-lime-950/30"
     >
       <div className="grid lg:grid-cols-2">
-        <div className="relative flex items-center bg-blue-950/30 p-4 sm:p-8">
+        <div className="relative flex items-center justify-center bg-blue-950/30 p-4 sm:p-8">
           {project.image && (
             <Image
               src={project.image}
@@ -30,7 +30,7 @@ export default function FeaturedGame({
               width={1536}
               height={1024}
               sizes="(max-width: 1024px) 100vw, 50vw"
-              className="h-auto w-full rounded-2xl"
+              className="h-auto max-h-[34rem] w-auto max-w-full rounded-2xl object-contain"
             />
           )}
         </div>

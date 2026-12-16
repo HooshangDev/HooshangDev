@@ -17,6 +17,9 @@ export default function CoverflowCarousel({ images }: Props) {
   const [selectedIndex, setSelectedIndex] = useState(middleStartIndex)
   const [isDragging, setIsDragging] = useState(false)
   const [version, setVersion] = useState<string | null>(null)
+  const [imageRatios, setImageRatios] = useState<Record<string, number>>({})
+  const selectedIndexRef = useRef(selectedIndex)
+  selectedIndexRef.current = selectedIndex
   const containerRef = useRef<HTMLDivElement>(null)
   const itemRefs = useRef<Array<HTMLDivElement | null>>([])
   const isDraggingRef = useRef(false)
@@ -121,7 +124,7 @@ const autoScrollStoppedRef = useRef(true)
   }, [scrollToIndex, updateSelectedFromScroll])
 
   useEffect(() => {
-  const initialIndex = 0
+  const initialIndex = middleStartIndex
   setSelectedIndex(initialIndex)
 
   requestAnimationFrame(() => {
@@ -129,6 +132,11 @@ const autoScrollStoppedRef = useRef(true)
     initializedRef.current = true
   })
 }, [images, middleStartIndex, scrollToIndex])
+
+  useEffect(() => {
+    // Image dimensions can change the positions of every following slide.
+    scrollToIndex(selectedIndexRef.current, 'auto')
+  }, [imageRatios, scrollToIndex])
 
   useEffect(() => {
     if (process.env.NODE_ENV === 'development') {
@@ -265,6 +273,7 @@ useEffect(() => {
       <div
         ref={containerRef}
         className="
+          relative
           flex
           items-center
           justify-start
@@ -278,7 +287,7 @@ useEffect(() => {
         "
         style={{
           perspective: '1500px',
-          scrollBehavior: isDragging ? 'auto' : 'smooth',
+          scrollBehavior: 'auto',
           touchAction: 'pan-y',
         }}
         onPointerDown={onPointerDown}
@@ -289,6 +298,8 @@ useEffect(() => {
         {loopedImages.map((image, index) => {
           const offset = index - selectedIndex
           const isSelected = index === selectedIndex
+          const ratio = imageRatios[image]
+          const isPortrait = ratio !== undefined && ratio < 1
 
           return (
             <motion.div
@@ -316,13 +327,13 @@ useEffect(() => {
               }}
               className="
                 relative
-                w-[min(78vw,600px)]
-                aspect-[30/17]
                 shrink-0
                 cursor-pointer
               "
               style={{
                 transformStyle: 'preserve-3d',
+                width: isPortrait ? 'min(68vw, 300px)' : 'min(78vw, 600px)',
+                aspectRatio: ratio ?? 30 / 17,
               }}
             >
               <Image
@@ -331,6 +342,14 @@ useEffect(() => {
                 fill
                 sizes="(max-width: 768px) 78vw, 600px"
                 unoptimized
+                onLoad={(event) => {
+                  const { naturalWidth, naturalHeight } = event.currentTarget
+                  if (!naturalWidth || !naturalHeight) return
+                  const loadedRatio = naturalWidth / naturalHeight
+                  setImageRatios((current) => current[image] === loadedRatio
+                    ? current
+                    : { ...current, [image]: loadedRatio })
+                }}
                 className="
                   object-contain
                   bg-black/30

@@ -212,26 +212,25 @@
     {
       "title": "Snake Quizz Ladder",
       "engine": "Unity · C# · Node.js",
-      "description": "My independently developed multiplayer board game brings quiz challenges to snakes and ladders. Roll the dice, climb the board and test your knowledge, with category-based trophies that give every answer a sense of progression. Recent development adds clubs, friend requests and real-time chat, alongside a remotely configured cosmetics shop and player customization. Built with Unity and a Node.js backend, the game combines server-authoritative dice outcomes with physics-driven dice animation. Now approaching a playable demo.",
-      "image": "/images/projects/snakeLadder.png",
+      "description": "My independently developed multiplayer board game brings quiz challenges to snakes and ladders. Roll the dice, climb the board and test your knowledge, with category-based trophies that give every answer a sense of progression. Recent development adds clubs, friend requests and real-time chat, alongside a remotely configured cosmetics shop and player customization. Built with Unity and a Node.js backend, the game combines server-authoritative dice outcomes with physics-driven dice animation. Now approaching a playable demo. The gallery shows work-in-progress gameplay, emotes, a guided quiz tutorial and player customization.",
+      "image": "/images/projects/snake-quizz-ladder/gameplay-2026-12-14.png",
       "screenshots": [
-        "/images/projects/dice_cool.jpg",
-        "/images/projects/sql/sql8.png",
-        "/images/projects/sql/sql9.png",
-        "/images/projects/sql/sql10.png",
-        "/images/projects/sql/sql11.png",
-        "/images/projects/sql/sql12.png",
-        "/images/projects/sql/sql13.png",
-        "/images/projects/sql/sql14.png",
-        "/images/projects/sql/sql15.png",
-        "/images/projects/sql/sql16.png",
-        "/images/projects/sql/sql17.png",
-        "/images/projects/sql/sql18.png",
-        "/images/projects/sql/sql19.png",
-        "/images/projects/sql/sql20.png"
+        "/images/projects/snake-quizz-ladder/gameplay-2026-12-14.png",
+        "/images/projects/snake-quizz-ladder/emotes-2026-12-14.png",
+        "/images/projects/snake-quizz-ladder/tutorial-2026-12-14.png",
+        "/images/projects/snake-quizz-ladder/quiz-2026-12-14.png",
+        "/images/projects/snake-quizz-ladder/quiz-difficulty-2026-12-14.png",
+        "/images/projects/snake-quizz-ladder/customization-2026-12-14.png",
+        "/images/projects/snake-quizz-ladder/match-results.jpg",
+        "/images/projects/snake-quizz-ladder/club.jpg"
       ],
       "video": "/videos/projects/snakeladder.mp4",
-      "highlights": [],
+      "highlights": [
+        "Server-authoritative multiplayer dice outcomes with physics-driven client animation and networked pawn movement.",
+        "Quiz challenges with difficulty selection and category-based trophy progression.",
+        "Friends, real-time chat and clubs with member profiles and shared trophy totals.",
+        "Cosmetic board collections and player loadouts, with a remotely configured shop."
+      ],
       "cover": {
         "eyebrow": "",
         "title": "",
@@ -280,9 +279,10 @@
   },
   "about": {
     "title": "About",
-    "description": "Gameplay and Systems Engineer with 4+ years of experience across Unreal Engine and Unity Engine development, specializing in multiplayer architecture, backend integration, and physics-driven gameplay systems.",
+    "description": "Gameplay and Systems Engineer with 4+ years of experience across Unreal Engine and Unity Engine development, specializing in multiplayer architecture, backend integration, and physics-driven gameplay systems.\n\nFamiliar with Unreal Engine’s Gameplay Ability System (GAS) fundamentals, with hands-on work connecting gameplay tags to cinematics and working with NPC attack abilities, damage and hit-reaction montages. I also integrate Sequencer-driven animation, voice and subtitles.",
     "skills": [
       "Unreal Engine",
+      "Gameplay Ability System (GAS)",
       "Unity Engine",
       "C++",
       "C#",
@@ -297,6 +297,8 @@
     "techTitle": "Tech Stack",
     "techStack": [
       "Unreal Engine 5",
+      "Gameplay Ability System (GAS)",
+      "Gameplay Tags",
       "Unity",
       "C++",
       "C#",
@@ -339,6 +341,25 @@
       }
     ],
     "commercial": [
+      {
+        "title": "Unreal Engine Gameplay Systems",
+        "subtitle": "Current development work",
+        "engine": "Unreal Engine / GAS / Blueprints",
+        "image": "",
+        "bullets": [
+          "Connected GAS gameplay-tag triggers to cinematic playback and animation.",
+          "Worked with NPC attack abilities that apply damage and trigger player hit-reaction montages.",
+          "Integrated Sequencer-driven animation, voice playback and timed subtitles."
+        ],
+        "skills": [
+          "GAS",
+          "Gameplay Tags",
+          "Blueprints",
+          "Sequencer",
+          "Combat Systems"
+        ],
+        "featured": false
+      },
       {
         "title": "Farhangian VR Science Lab",
         "subtitle": "Latest work experience · Lab development",
@@ -493,7 +514,7 @@
         "title": "Snake Quizz Ladder",
         "subtitle": "Personal indie game · Approaching a playable demo",
         "engine": "Unity + Node.js",
-        "image": "/images/projects/snakeLadder.png",
+        "image": "/images/projects/snake-quizz-ladder/gameplay-2026-12-14.png",
         "bullets": [
           "Developing a multiplayer snakes-and-ladders game with quiz challenges and category trophy progression.",
           "Built server-authoritative dice outcomes with physics-driven client animation and networked pawn movement.",
@@ -562,7 +583,8 @@
       "GameAnalytics Integration",
       "Live Ops Infrastructure",
       "Multiplayer Systems",
-      "VR Gameplay Development"
+      "VR Gameplay Development",
+      "Gameplay Ability System (GAS)"
     ]
   },
   "contact": {
