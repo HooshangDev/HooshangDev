@@ -44,7 +44,7 @@ export default function Project({
           </p>
         </div>
 
-        <span className="rounded-full border border-blue-500/30 bg-blue-500/10 px-4 py-2 text-sm font-semibold text-blue-300 whitespace-nowrap">
+        <span className="max-w-full self-start rounded-full border border-blue-500/30 bg-blue-500/10 px-4 py-2 text-sm font-semibold text-blue-300 whitespace-normal md:whitespace-nowrap">
           {engine}
         </span>
       </div>

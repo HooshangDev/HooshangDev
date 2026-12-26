@@ -23,7 +23,7 @@ export default function ProjectsContent({ content }: { content: Content }) {
       <h2 className="text-3xl font-bold mt-16 mb-8">
         {content.projectsPage.moreTitle}
       </h2>
-      <div className="grid md:grid-cols-2 gap-10">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
         {content.projects
           .filter((project) => project.title !== content.featured.projectTitle)
           .map((project, index) => (
