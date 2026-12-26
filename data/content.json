@@ -71,11 +71,22 @@
       "description": "Created and developed entirely on my own. A satirical idle management game where everyday inconveniences become a business. Grow from an office building into a shopping district, automate departments with managers, and balance lucrative cases against rising suspicion. I created a two-chapter campaign with permanent rebrand policies, offline earnings, interactive 3D rooms and Persian / English localization. Playable as a self-contained offline browser game, with an Android build integrating optional rewarded ads and in-app purchases.",
       "image": "/images/projects/inconvenience-inc/shopping-district.png",
       "screenshots": [
-        "/images/projects/inconvenience-inc/office-fa.png",
-        "/images/projects/inconvenience-inc/products-fa.png",
         "/images/projects/inconvenience-inc/elevator-en.png",
+        "/images/projects/inconvenience-inc/upgrades-en.png",
         "/images/projects/inconvenience-inc/managers-en.png",
-        "/images/projects/inconvenience-inc/cases-en.png"
+        "/images/projects/inconvenience-inc/cases-en.png",
+        "/images/projects/inconvenience-inc/supermarket-en.png",
+        "/images/projects/inconvenience-inc/familiar-en.png",
+        "/images/projects/inconvenience-inc/fast-pass-en.png",
+        "/images/projects/inconvenience-inc/elevator-fa.png",
+        "/images/projects/inconvenience-inc/upgrades-fa.png",
+        "/images/projects/inconvenience-inc/managers-fa.png",
+        "/images/projects/inconvenience-inc/cases-fa.png",
+        "/images/projects/inconvenience-inc/supermarket-fa.png",
+        "/images/projects/inconvenience-inc/familiar-fa.png",
+        "/images/projects/inconvenience-inc/fast-pass-fa.png",
+        "/images/projects/inconvenience-inc/office-fa.png",
+        "/images/projects/inconvenience-inc/products-fa.png"
       ],
       "highlights": [
         "Solo development of the complete game, from initial concept through implementation and Android integration.",
