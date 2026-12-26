@@ -68,7 +68,7 @@
     {
       "title": "Inconvenience Inc.",
       "engine": "JavaScript · Three.js · Android",
-      "description": "A satirical idle management game where everyday inconveniences become a business. Grow from an office building into a shopping district, automate departments with managers, and balance lucrative cases against rising suspicion. I created a two-chapter campaign with permanent rebrand policies, offline earnings, interactive 3D rooms and Persian / English localization. Playable as a self-contained offline browser game, with an Android build integrating optional rewarded ads and in-app purchases.",
+      "description": "Created and developed entirely on my own. A satirical idle management game where everyday inconveniences become a business. Grow from an office building into a shopping district, automate departments with managers, and balance lucrative cases against rising suspicion. I created a two-chapter campaign with permanent rebrand policies, offline earnings, interactive 3D rooms and Persian / English localization. Playable as a self-contained offline browser game, with an Android build integrating optional rewarded ads and in-app purchases.",
       "image": "/images/projects/inconvenience-inc/shopping-district.png",
       "screenshots": [
         "/images/projects/inconvenience-inc/office-fa.png",
@@ -78,6 +78,7 @@
         "/images/projects/inconvenience-inc/cases-en.png"
       ],
       "highlights": [
+        "Solo development of the complete game, from initial concept through implementation and Android integration.",
         "Idle economy with department upgrades, manager automation, offline production and permanent rebrand progression.",
         "Timed manager-pair cases with suspicion, investigations and risk / reward decisions across two chapters.",
         "Interactive Three.js rooms with a still-render fallback and a self-contained offline HTML build.",
@@ -87,11 +88,12 @@
     {
       "title": "Bazaar Run",
       "engine": "Unity 6 · C# · UI Toolkit · Android",
-      "description": "A portrait trading game about growing a small business through buying, traveling and selling in a changing market. Plan each day around limited action points, perishable goods, local supply and demand, and inflation. Upgrade from a handcart to a cargo bicycle and pickup as harvest booms, demand spikes and fuel costs reshape your opportunities. I built a deterministic economy in an engine-independent C# domain, a localized trading desk and Android reward integration. The video is the English promotional teaser.",
+      "description": "Created and developed entirely on my own. A portrait trading game about growing a small business through buying, traveling and selling in a changing market. Plan each day around limited action points, perishable goods, local supply and demand, and inflation. Upgrade from a handcart to a cargo bicycle and pickup as harvest booms, demand spikes and fuel costs reshape your opportunities. I built a deterministic economy in an engine-independent C# domain, a localized trading desk and Android reward integration. The video is the English promotional teaser.",
       "image": "/images/projects/bazaar-run/cover.png",
       "screenshots": [],
       "video": "/videos/projects/bazaar-run/english-teaser.mp4",
       "highlights": [
+        "Solo development of the complete game, from initial concept through implementation and Android integration.",
         "Deterministic trading simulation with integer-cent transactions, FIFO inventory, spoilage and inflation-adjusted net worth.",
         "Action-point travel, seeded economic events, vehicle upgrades and chapter milestone progression.",
         "Engine-independent domain and application layers, ScriptableObject balancing and economy test coverage.",
@@ -545,11 +547,11 @@
     "personal": [
       {
         "title": "Inconvenience Inc.",
-        "subtitle": "Personal indie game · Two-chapter idle campaign",
+        "subtitle": "Solo Developer · Two-chapter idle campaign",
         "engine": "JavaScript / Three.js / Android",
         "image": "/images/projects/inconvenience-inc/shopping-district.png",
         "bullets": [
-          "Created a satirical idle management game spanning an office building and shopping district.",
+          "Created and developed the entire game independently, spanning an office building and shopping district.",
           "Built department upgrades, manager automation, timed cases, suspicion and permanent rebrand policies.",
           "Implemented offline earnings, local saves, guided tutorials and Persian / English localization.",
           "Delivered interactive 3D rooms, a portable offline browser build and Android billing / rewarded-ad integration."
@@ -559,10 +561,11 @@
       },
       {
         "title": "Bazaar Run",
-        "subtitle": "Personal indie game · Android trading game",
+        "subtitle": "Solo Developer · Android trading game",
         "engine": "Unity 6 / C# / UI Toolkit",
         "image": "/images/projects/bazaar-run/cover.png",
         "bullets": [
+          "Created and developed the entire game independently, from concept to the Android build.",
           "Built a deterministic trading economy with inflation, supply and demand, FIFO inventory and spoilage.",
           "Implemented daily action points, travel fees, seeded market events and vehicle progression.",
           "Separated the C# domain and application layers from Unity, with configurable balance data and economy tests.",
